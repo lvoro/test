@@ -1,0 +1,32 @@
+code_station,nom_station,cours d’eau,seuil jaune bas,seuil jaune haut,seuil orange bas,seuil orange haut,seuil rouge bas,tronçon,ZIP
+O243402001,Boulogne,Gesse,,,,,,Gimone-Save,
+O245291001,Isle en Dodon,Save,,,,,,Gimone-Save,
+O246293001,Lombez,Save,2.5,2.7,3.6,3.8,4.5,Gimone-Save,oui
+O252291001,Isle Jourdain,Save,5.3,5.5,6.2,6.4,7.6,Gimone-Save,oui
+O273501001,Tirent Pontejac,Gimone,4.1,,,,,Gimone-Save,
+O274331001,Gimont,Gimone,2.6,2.8,4.0,4.3,5.9,Gimone-Save,oui
+O605401001,Aubiet,Arrats,2.7,2.8,4.0,4.2,6.0,Gers-Arrats,
+O606401001,Mauvezin,Arrats,2.6,2.8,3.3,3.5,4.5,Gers-Arrats,
+O622251001,Masseube,Gers,3.0,3.5,4.0,4.5,6.0,Gers-Arrats,oui
+O625401001,St Jean Le Comtal,Sousson,2.6,,,,,Gers-Arrats,
+O623501001,Orbessan,Gers,5.0,,,,,Gers-Arrats,
+O630252001,Auch,Gers,1.2,1.4,4.0,4.3,6.3,Gers-Arrats,oui
+O631000101,Montestruc,Gers,,,,,,Gers-Arrats,
+O633251101,Fleurance,Gers,6.5,,,,,Gers-Arrats,
+O633251001,Lectoure,Gers,2.5,3.0,3.55,3.6,4.0,Gers-Arrats,
+O665401001,Castera Verduzan,Auloue,2.2,2.4,3.0,3.2,5.1,Baise-Osse-Gelise,oui
+O650251001,Trie sur Baïse,Baïse,,,,,,Baise-Osse-Gelise,
+O654294001,Mirande,Baïse,3.0,3.3,4.0,4.3,5.0,Baise-Osse-Gelise,oui
+O661291001,SJPoutge,Baïse,4.6,4.9,6.3,6.6,6.8,Baise-Osse-Gelise,
+O666292001,Condom,Baïse,1.8,2.2,3.0,3.2,3.8,Baise-Osse-Gelise,oui
+O682461001,Montesquiou,Osse,1.6,,,,,Baise-Osse-Gelise,
+O686461001,Vic_Fezensac,Osse,3.3,3.5,4.5,5.0,5.5,Baise-Osse-Gelise,oui
+Q064402001,Mielan,Boues,3.55,3.75,4.8,5.0,5.5,Arros-Boues,
+Q052253001,Tournay,Arros,,,,,,Arros-Boues,
+Q061253001,Villecomtal,Arros,3.2,3.5,4.7,4.9,6.15,Arros-Boues,oui
+Q067231001,Plaisance,Arros,2.0,2.2,3.4,3.6,5.85,Arros-Boues,oui
+Q045001001,Cahuzac,Adour,2.3,2.5,,,,Adour-moyen,oui
+Q074002001,Riscle,Adour,1.9,2.2,3.1,3.3,4.5,Adour-moyen,oui
+Q110001002,Aire sur Adour,Adour,1.85,2.0,3.4,3.6,4.5,Adour-moyen,oui
+Q204251001,Nogaro,Midou,2.0,,,,,Midouze,
+Q224291001,Cazaubon,Douze,2.5,2.8,3.7,4.0,4.9,Midouze,oui
